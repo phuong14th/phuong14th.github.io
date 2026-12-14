@@ -3,3 +3,6 @@ description: "PhD Student in Economics"
 theme: minima
 url: "https://phuong14th.github.io"
 markdown: kramdown
+
+plugins:
+  - jekyll-sitemap
